@@ -160,6 +160,10 @@ const config: Config = {
               label: 'Dokümantasyon Deposu',
               href: 'https://github.com/octacity-org/octacity-docs',
             },
+            {
+              label: 'Octacity Leaderboard',
+              href: 'https://octacity-org.github.io/octacity-leaderboard/',
+            },
           ],
         },
       ],
